@@ -7,7 +7,6 @@ const HELPERS = join(__dirname, 'theme/hbs-helpers');
 const { birthDate } = require(join(HELPERS, 'birth-date.js'));
 const { dateHelpers } = require(join(HELPERS, 'date-helpers.js'));
 const { paragraphSplit } = require(join(HELPERS, 'paragraph-split.js'));
-const { plainText } = require(join(HELPERS, 'plain-text.js'));
 const { toLowerCase } = require(join(HELPERS, 'to-lower-case.js'));
 const { spaceToDash } = require(join(HELPERS, 'space-to-dash.js'));
 
@@ -15,7 +14,6 @@ const { MY, Y, DMY } = dateHelpers;
 
 Handlebars.registerHelper('birthDate', birthDate);
 Handlebars.registerHelper('paragraphSplit', paragraphSplit);
-Handlebars.registerHelper('plainText', plainText);
 Handlebars.registerHelper('spaceToDash', spaceToDash);
 Handlebars.registerHelper('toLowerCase', toLowerCase);
 Handlebars.registerHelper('MY', MY);
